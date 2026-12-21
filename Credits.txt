@@ -1,0 +1,12 @@
+VYOM / Aagney-22 / Gajendra Meena
+Original ship, interface and game code. Three.js r160, MIT, see Three-LICENSE.txt.
+Planet, Moon, Sun, Saturn rings and star textures by Solar System Scope
+https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International https://creativecommons.org/licenses/by/4.0/
+Maps are combined, illuminated and color graded in real time.
+Keep these attributions with redistributed copies.
+Horizon edition adds original stereo synthesis and procedural 3D landscapes.
+The four fictional dwarf maps from Solar System Scope are illustrative.
+Pluto map PIA11707 from NASA/JHUAPL/SwRI, New Horizons mission
+https://science.nasa.gov/image-detail/amf-pia11707/
+Unmapped southern areas are extended by the shader.
